@@ -2,6 +2,11 @@
 
 A simple and efficient Python utility to merge multiple PDF files into a single document using a reliable and lightweight library.
 
+![Free PDF Merger](https://img.shields.io/badge/Free-PDF%20Merger-blue)
+![Views](https://komarev.com/ghpvc/?username=jonasschen&repo=open-source-pdf-merger&color=blue)
+![Forks](https://img.shields.io/github/forks/jonasschen/open-source-pdf-merger?style=social)
+![Python](https://img.shields.io/badge/Python-3.10.12-green)
+
 ## Features
 
 - Merge multiple PDF files into one
